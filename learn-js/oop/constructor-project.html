@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Person App</title>
+  </head>
+  <body>
+    <h2>Tambah Orang</h2>
+
+    <input type="text" id="firstName" placeholder="First Name" />
+    <input type="text" id="lastName" placeholder="Last Name" />
+    <button onclick="addPerson()">Tambah</button>
+
+    <h2>Daftar Orang</h2>
+    <ul id="personList"></ul>
+
+    <script>
+      // CONSTRUCTOR FUNCTION
+      function Person(firstName, lastName) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+
+        this.sayHello = function () {
+          alert(`Hello, my name is ${this.firstName} ${this.lastName}`);
+        };
+      }
+
+      // TEMPAT NYIMPAN DATA
+      const persons = [];
+
+      function addPerson() {
+        const firstName = document.getElementById("firstName").value;
+        const lastName = document.getElementById("lastName").value;
+
+        const person = new Person(firstName, lastName);
+        persons.push(person);
+
+        renderPersons();
+      }
+
+      function renderPersons() {
+        const list = document.getElementById("personList");
+        list.innerHTML = "";
+
+        persons.forEach((person, index) => {
+          const li = document.createElement("li");
+          li.innerHTML = `
+          ${person.firstName} ${person.lastName}
+          <button onclick="persons[${index}].sayHello()">Say Hello</button>
+        `;
+          list.appendChild(li);
+        });
+      }
+    </script>
+  </body>
+</html>

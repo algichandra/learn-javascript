@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body></body>
+
+  <script>
+    // function greet() {
+    //   console.log("Algi Chandra");
+    // }
+
+    // greet();
+
+    // function greet(firtstName, lastName) {
+    //   console.log("Algi Chandra", "Aulia");
+    // }
+
+    // greet();
+
+    // function sum(x, y) {
+    //   return x + y;
+    // }
+
+    // let result = sum(1, 2);
+    // console.log(result);
+
+    //Arrow function
+    // before
+    // function greet() {
+    //   return "Algi Chandra";
+    // }
+
+    // console.log(greet("Algi Chandra"));
+
+    // let firstName = () => {
+    //   return "Algi Chandra";
+    // };
+
+    // console.log(firstName());
+
+    // x = findMax(1, 123, 500, 115, 44, 88);
+
+    // function findMax() {
+    //   let max = -Infinity;
+    //   for (let i = 0; i < arguments.length; i++) {
+    //     if (arguments[i] > max) {
+    //       max = arguments[i];
+    //     }
+    //   }
+    //   return max;
+    // }
+
+    // console.log(x);
+
+    // const myObject = {
+    //   firstName: "Algi",
+    //   lastName: "Chandra",
+    //   age: 20,
+    //   fullName: function () {
+    //     return this.firstName + " " + this.lastName;
+    //   },
+    // };
+    // console.log(myObject.fullName());
+
+    // function sumAll(num1, num2) {
+    //   this.num1 = num1;
+    //   this.num2 = num2;
+    //   return this.num1 + this.num2;
+    // }
+
+    // const obj = sumAll(1, 2);
+    // console.log(obj);
+
+    //Method call() in javascript
+    const person = {
+      fullName: function (city, country) {
+        return (
+          this.firstName + " " + this.lastName + ", " + city + ", " + country
+        );
+      },
+    };
+
+    const person1 = {
+      firstName: "Algi",
+      lastName: "Chandra",
+    };
+
+    console.log(person.fullName.call(person1, "Jakarta", "Indonesia"));
+  </script>
+</html>

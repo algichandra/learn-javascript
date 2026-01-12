@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class</title>
+  </head>
+  <body>
+    <script>
+      //ini yang dinamakan prototype
+      class Person {
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+
+        //gaperlu nambahin kata function kalo memakai class
+        sayHello(name) {
+          console.log(
+            `Hello ${name}, My name is ${this.name} and my age is ${this.age}`
+          );
+        }
+
+        //ini cara lama ketika menggunakan function constructor dan menempelnya di object person
+        // this.sayHello = function (name) {
+        //   console.log(
+        //     `Hello ${name}, My name is ${this.name} and my age is ${this.age}`
+        //   );
+        // };
+      }
+
+      //ini yang dinamakan instance object
+      const person = new Person("Algi", 20);
+      person.sayHello("Aulia");
+      console.info(person);
+    </script>
+  </body>
+</html>

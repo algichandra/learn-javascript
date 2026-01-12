@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class Inheritance</title>
+  </head>
+  <body>
+    <script>
+      class Employee {
+        constructor(name) {
+          this.name = name;
+        }
+        sayHello(name) {
+          console.log(`Hello ${name}, My name is Employee ${this.name}`);
+        }
+      }
+
+      class Manager extends Employee {
+        sayHello(name) {
+          console.log(`Hello ${name}, My name is Manager ${this.name}`);
+        }
+      }
+
+      const budi = new Employee();
+      budi.name = "Budi";
+      budi.sayHello("Joko");
+
+      const joko = new Manager();
+      joko.name = "Joko";
+      joko.sayHello("Budi");
+
+      console.info(budi);
+      console.info(joko);
+    </script>
+  </body>
+</html>

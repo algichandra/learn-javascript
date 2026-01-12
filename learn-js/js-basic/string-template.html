@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>String template</title>
+  </head>
+  <body>
+    <script>
+      const name = "Algi Chandra Aulia";
+      const firstName = "Algi";
+      const middleName = "Chandra";
+      const lastName = "Aulia;";
+
+      const template = `Nama : ${firstName} ${middleName} ${lastName}`;
+      console.log(template);
+
+      const nilai = 50;
+      const template2 = `Nama :${name}, Lulus : ${nilai > 40}`;
+      console.log(template2);
+
+      const multiline = `Nama Saya Algi,
+Sekarang umur saya 20 th,
+Pengen jadi Programmer`;
+
+      document.writeln("<pre>");
+      document.writeln(multiline);
+      document.writeln("</pre>");
+    </script>
+  </body>
+</html>

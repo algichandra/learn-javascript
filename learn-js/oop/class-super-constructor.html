@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class Super Constructor</title>
+  </head>
+  <body>
+    <script>
+      class Employee {
+        constructor(firstName) {
+          this.firstName = firstName;
+        }
+        sayHello(name) {
+          console.log(`Hello ${name}, My name is Employee ${this.firstName}`);
+        }
+      }
+
+      class Manager extends Employee {
+        constructor(firstName, lastName) {
+          //pemanggilan super hanya bisa dilakukan di constructor
+          super(firstName);
+          this.lastName = lastName;
+        }
+        sayHello(name) {
+          console.log(
+            `Hello ${name}, My name is Manager ${this.firstName} ${this.lastName}`
+          );
+        }
+      }
+
+      const budi = new Employee("Budi");
+      budi.sayHello("Joko");
+
+      const joko = new Manager("Algi", "Chandra");
+      joko.sayHello("Budi");
+
+      console.info(budi);
+      console.info(joko);
+    </script>
+  </body>
+</html>
