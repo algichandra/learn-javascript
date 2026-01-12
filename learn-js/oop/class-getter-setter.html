@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class : Getter Setter</title>
+  </head>
+  <body>
+    <script>
+      class Person {
+        constructor(firstName, lastName) {
+          this.firstName = firstName;
+          this.lastName = lastName;
+        }
+
+        get fullName() {
+          return `${this.firstName} ${this.lastName}`;
+        }
+
+        set fullName(value) {
+          const [firstName, lastName] = value.split(" ");
+          //   this.firstName = result[0];
+          //   this.lastName = result[1];
+          this.firstName = firstName;
+          this.lastName = lastName;
+        }
+      }
+
+      const algi = new Person("Algi", "Chandra");
+      console.log(algi.fullName);
+    </script>
+  </body>
+</html>
